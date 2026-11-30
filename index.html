@@ -95,20 +95,25 @@
   gtag('js', new Date());
 </script>
 
+<!-- Event snippet for Submit lead form conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
 <script>
-  function enviarConversionMejorada(correoCliente, telefonoCliente) {
-    gtag('set', 'user_data', {
-      "email": (correoCliente || "").trim().toLowerCase(),
-      "phone_number": (telefonoCliente || "").trim()
-    });
-
-    gtag('event', 'conversion', {
-      'send_to': 'AW-18554689349/w4LyCIz6l7odEMWuyI9F',
-      'value': 1.0,
-      'currency': 'USD'
-    });
-  }
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18554689349/re-OCPWas8IdEMWuyI9F',
+      'event_callback': callback
+  });
+  return false;
+}
 </script>
+
+
+
 </head>
 <body>
 
