@@ -201,6 +201,8 @@ header {
     box-shadow: 0 15px 30px var(--shadow);
 }
 
+
+
 /* ==========================================================================
    COMPONENTES GENERALES Y SECCIONES
    ========================================================================== */
@@ -806,6 +808,7 @@ footer {
     display: flex;
     align-items: center;
     justify-content: center;
+    
 }
 
 .menu-card-img img {
@@ -944,6 +947,9 @@ footer {
     color: #d9534f;
 }
 
+
+
+
 @keyframes fadeIn {
     from { opacity: 0; }
     to { opacity: 1; }
@@ -1057,3 +1063,4 @@ footer {
         padding: 30px 20px;
     }
 }
+
